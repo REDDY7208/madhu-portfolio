@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ── */
+@layer base {
+  :root {
+    --navy-950: #020818;
+    --navy-900: #050d1f;
+    --navy-800: #0a1628;
+    --cyan-400: #22d3ee;
+    --cyan-500: #06b6d4;
+  }
+
+  * {
+    @apply border-white/10;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    @apply bg-[#020818] text-white;
+  }
+
+  body {
+    @apply bg-[#020818] text-white antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::selection {
+    background: rgba(34, 211, 238, 0.25);
+    color: #fff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #020818;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(34, 211, 238, 0.3);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 211, 238, 0.6);
+  }
+}
+
+/* ── Components ── */
+@layer components {
+  /* Glass card */
+  .glass-card {
+    @apply bg-white/[0.04] border border-white/[0.08] rounded-2xl backdrop-blur-sm;
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+
+  .glass-card-hover {
+    @apply glass-card transition-all duration-300 hover:border-cyan-400/30 hover:bg-white/[0.07];
+    &:hover {
+      box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(34, 211, 238, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+  }
+
+  /* Primary button */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm
+           bg-cyan-400 text-navy-950 transition-all duration-300
+           hover:bg-cyan-300 hover:shadow-cyan active:scale-95;
+  }
+
+  /* Outline button */
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm
+           border border-cyan-400/40 text-cyan-400 transition-all duration-300
+           hover:border-cyan-400 hover:bg-cyan-400/10 active:scale-95;
+  }
+
+  /* Ghost button */
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm
+           text-white/70 transition-all duration-300
+           hover:text-white hover:bg-white/[0.06] active:scale-95;
+  }
+
+  /* Section label */
+  .section-label {
+    @apply inline-flex items-center gap-2 text-cyan-400 text-xs font-mono font-semibold
+           tracking-[0.2em] uppercase mb-4;
+  }
+
+  /* Section heading */
+  .section-heading {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight;
+  }
+
+  /* Cyan gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent;
+  }
+
+  /* Grid background */
+  .bg-grid {
+    background-image: linear-gradient(rgba(34, 211, 238, 0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(34, 211, 238, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  /* Glow dot */
+  .glow-dot {
+    @apply w-1.5 h-1.5 rounded-full bg-cyan-400;
+    box-shadow: 0 0 6px rgba(34, 211, 238, 0.8);
+  }
+
+  /* Tag pill */
+  .tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium
+           bg-cyan-400/10 text-cyan-400 border border-cyan-400/20;
+  }
+
+  /* Input field */
+  .form-input {
+    @apply w-full bg-white/[0.04] border border-white/10 rounded-xl px-4 py-3
+           text-white placeholder:text-white/30 text-sm
+           focus:outline-none focus:border-cyan-400/50 focus:bg-white/[0.06]
+           transition-all duration-200;
+  }
+
+  /* Nav link */
+  .nav-link {
+    @apply text-sm text-white/60 hover:text-white transition-colors duration-200 relative;
+  }
+
+  .nav-link.active {
+    @apply text-cyan-400;
+  }
+
+  /* Timeline line */
+  .timeline-line {
+    @apply absolute left-4 top-8 bottom-0 w-px bg-gradient-to-b from-cyan-400/40 to-transparent;
+  }
+
+  /* Stat card */
+  .stat-card {
+    @apply glass-card p-6 text-center;
+  }
+
+  /* Workflow step */
+  .workflow-step {
+    @apply glass-card p-5 flex items-start gap-4 relative;
+  }
+}
+
+/* ── Utilities ── */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animation-delay-100 { animation-delay: 100ms; }
+  .animation-delay-200 { animation-delay: 200ms; }
+  .animation-delay-300 { animation-delay: 300ms; }
+  .animation-delay-400 { animation-delay: 400ms; }
+  .animation-delay-500 { animation-delay: 500ms; }
+
+  .fade-up {
+    animation: fadeUp 0.6s ease forwards;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50%       { transform: translateY(-8px); }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  /* Radial hero glow */
+  .hero-glow {
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(34, 211, 238, 0.12) 0%, transparent 70%);
+  }
+
+  /* Parallax background */
+  .parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  /* Logo name slide-in animation */
+  .logo-word {
+    display: inline-block;
+    animation: logoSlideIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .logo-word-1 { animation-delay: 0ms; }
+  .logo-word-2 { animation-delay: 120ms; }
+  .logo-word-3 { animation-delay: 240ms; }
+
+  @keyframes logoSlideIn {
+    from { opacity: 0; transform: translateX(-16px); }
+    to   { opacity: 1; transform: translateX(0); }
+  }
+}
