@@ -22,12 +22,12 @@ export default function AIAssistantPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/09-ai-civil-assistant.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
-        <div className="absolute top-1/4 right-0 w-96 h-96 rounded-full bg-cyan-400/5 blur-3xl" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
+        <div className="absolute top-1/4 right-0 w-96 h-96 rounded-full bg-copper/5 blur-3xl" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="flex items-center gap-4 mb-6">
-            <div className="w-14 h-14 rounded-2xl bg-cyan-400/15 border border-cyan-400/30 flex items-center justify-center animate-pulse-slow">
-              <Bot size={26} className="text-cyan-400" />
+            <div className="w-14 h-14 rounded-2xl bg-copper/15 border border-copper/30 flex items-center justify-center animate-pulse-slow">
+              <Bot size={26} className="text-copper" />
             </div>
             <div>
               <div className="section-label mb-0">
@@ -50,7 +50,7 @@ export default function AIAssistantPage() {
               { icon: <Zap size={12} />, label: "Instant Answers" },
             ].map((f) => (
               <span key={f.label} className="flex items-center gap-1.5 px-3 py-1.5 rounded-full glass-card text-xs text-white/60">
-                <span className="text-cyan-400">{f.icon}</span>
+                <span className="text-copper">{f.icon}</span>
                 {f.label}
               </span>
             ))}
@@ -91,7 +91,7 @@ export default function AIAssistantPage() {
                 <div className="space-y-2">
                   {aiSuggestions.map((s) => (
                     <p key={s} className="text-white/40 text-xs flex items-start gap-2">
-                      <span className="text-cyan-400 mt-0.5">•</span>
+                      <span className="text-copper mt-0.5">•</span>
                       {s}
                     </p>
                   ))}
@@ -99,14 +99,14 @@ export default function AIAssistantPage() {
               </div>
 
               {/* Note */}
-              <div className="glass-card p-5 rounded-2xl border border-cyan-400/10">
+              <div className="glass-card p-5 rounded-2xl border border-copper/10">
                 <div className="flex items-center gap-2 mb-2">
-                  <Zap size={14} className="text-cyan-400" />
+                  <Zap size={14} className="text-copper" />
                   <h3 className="text-white text-xs font-semibold">Connect to Real AI</h3>
                 </div>
                 <p className="text-white/40 text-xs leading-relaxed">
                   This assistant currently uses predefined responses. Connect it to OpenAI or another LLM API in{" "}
-                  <code className="text-cyan-400 font-mono">components/AIChat.tsx</code> for live answers.
+                  <code className="text-copper font-mono">components/AIChat.tsx</code> for live answers.
                 </p>
               </div>
             </div>

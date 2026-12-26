@@ -5,11 +5,11 @@ import PageShell from "@/components/PageShell";
 import { bimWorkflow } from "@/data/content";
 
 const workflowIcons: Record<string, React.ReactNode> = {
-  Box: <Box size={22} className="text-cyan-400" />,
-  GitMerge: <GitMerge size={22} className="text-cyan-400" />,
-  AlertTriangle: <AlertTriangle size={22} className="text-cyan-400" />,
-  FileText: <FileText size={22} className="text-cyan-400" />,
-  CheckCircle: <CheckCircle size={22} className="text-cyan-400" />,
+  Box: <Box size={22} className="text-copper" />,
+  GitMerge: <GitMerge size={22} className="text-copper" />,
+  AlertTriangle: <AlertTriangle size={22} className="text-copper" />,
+  FileText: <FileText size={22} className="text-copper" />,
+  CheckCircle: <CheckCircle size={22} className="text-copper" />,
 };
 
 const bimGallery = [
@@ -30,7 +30,7 @@ export default function BIMPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/06-bim-3d.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="section-label">
             <span className="glow-dot" />
@@ -68,20 +68,20 @@ export default function BIMPage() {
           {/* Vertical workflow on mobile, horizontal on desktop */}
           <div className="relative">
             {/* Connecting line */}
-            <div className="hidden lg:block absolute top-12 left-[10%] right-[10%] h-px bg-gradient-to-r from-transparent via-cyan-400/30 to-transparent" />
+            <div className="hidden lg:block absolute top-12 left-[10%] right-[10%] h-px bg-gradient-to-r from-transparent via-copper/30 to-transparent" />
 
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
               {bimWorkflow.map((step, i) => (
                 <div key={step.step} className="flex flex-col items-center text-center space-y-3 relative">
                   {/* Circle */}
-                  <div className="w-20 h-20 rounded-2xl bg-cyan-400/10 border border-cyan-400/30 flex flex-col items-center justify-center gap-1 relative z-10">
+                  <div className="w-20 h-20 rounded-2xl bg-copper/10 border border-copper/30 flex flex-col items-center justify-center gap-1 relative z-10">
                     {workflowIcons[step.icon]}
-                    <span className="text-cyan-400 text-[10px] font-mono font-bold">{step.step}</span>
+                    <span className="text-copper text-[10px] font-mono font-bold">{step.step}</span>
                   </div>
 
                   {/* Arrow (between steps) */}
                   {i < bimWorkflow.length - 1 && (
-                    <div className="lg:hidden text-cyan-400/30 text-xl">↓</div>
+                    <div className="lg:hidden text-copper/30 text-xl">↓</div>
                   )}
 
                   <div>
@@ -139,7 +139,7 @@ export default function BIMPage() {
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#020818]/70 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#111315]/70 to-transparent" />
                 <div className="absolute bottom-3 left-3">
                   <span className="tag text-[10px]">{item.label}</span>
                 </div>

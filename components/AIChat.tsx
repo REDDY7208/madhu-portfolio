@@ -88,8 +88,8 @@ export default function AIChat() {
       <button
         onClick={() => setOpen(true)}
         className={`fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 py-3 rounded-2xl
-          bg-cyan-400 text-[#020818] font-bold text-sm shadow-cyan
-          hover:bg-cyan-300 active:scale-95 transition-all duration-300
+          bg-copper text-[#F4F1EA] font-bold text-sm shadow-copper
+          hover:bg-copper-light active:scale-95 transition-all duration-300
           ${open ? "opacity-0 pointer-events-none" : "opacity-100"}`}
         aria-label="Open AI Assistant"
       >
@@ -105,10 +105,10 @@ export default function AIChat() {
       >
         <div className="glass-card flex flex-col overflow-hidden" style={{ maxHeight: "560px" }}>
           {/* Header */}
-          <div className="flex items-center justify-between p-4 border-b border-white/[0.08] bg-cyan-400/5">
+          <div className="flex items-center justify-between p-4 border-b border-white/[0.08] bg-copper/5">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-xl bg-cyan-400/20 border border-cyan-400/30 flex items-center justify-center">
-                <Bot size={16} className="text-cyan-400" />
+              <div className="w-8 h-8 rounded-xl bg-copper/20 border border-copper/30 flex items-center justify-center">
+                <Bot size={16} className="text-copper" />
               </div>
               <div>
                 <p className="text-white font-semibold text-sm">AI Civil Assistant</p>
@@ -132,10 +132,10 @@ export default function AIChat() {
               <div key={i} className={`flex gap-2.5 ${msg.role === "user" ? "flex-row-reverse" : ""}`}>
                 <div
                   className={`w-7 h-7 rounded-lg shrink-0 flex items-center justify-center text-xs
-                    ${msg.role === "assistant" ? "bg-cyan-400/20 border border-cyan-400/30" : "bg-white/10 border border-white/10"}`}
+                    ${msg.role === "assistant" ? "bg-copper/20 border border-copper/30" : "bg-white/10 border border-white/10"}`}
                 >
                   {msg.role === "assistant" ? (
-                    <Bot size={13} className="text-cyan-400" />
+                    <Bot size={13} className="text-copper" />
                   ) : (
                     <User size={13} className="text-white/60" />
                   )}
@@ -144,7 +144,7 @@ export default function AIChat() {
                   className={`rounded-2xl px-3.5 py-2.5 text-sm max-w-[80%] leading-relaxed
                     ${msg.role === "assistant"
                       ? "bg-white/[0.04] border border-white/[0.08] text-white/80"
-                      : "bg-cyan-400/15 border border-cyan-400/20 text-white"
+                      : "bg-copper/15 border border-copper/20 text-white"
                     }`}
                 >
                   {msg.content}
@@ -154,13 +154,13 @@ export default function AIChat() {
 
             {loading && (
               <div className="flex gap-2.5">
-                <div className="w-7 h-7 rounded-lg bg-cyan-400/20 border border-cyan-400/30 flex items-center justify-center">
-                  <Bot size={13} className="text-cyan-400" />
+                <div className="w-7 h-7 rounded-lg bg-copper/20 border border-copper/30 flex items-center justify-center">
+                  <Bot size={13} className="text-copper" />
                 </div>
                 <div className="bg-white/[0.04] border border-white/[0.08] rounded-2xl px-4 py-3 flex items-center gap-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/60 animate-bounce" style={{ animationDelay: "0ms" }} />
-                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/60 animate-bounce" style={{ animationDelay: "150ms" }} />
-                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-400/60 animate-bounce" style={{ animationDelay: "300ms" }} />
+                  <span className="w-1.5 h-1.5 rounded-full bg-copper/60 animate-bounce" style={{ animationDelay: "0ms" }} />
+                  <span className="w-1.5 h-1.5 rounded-full bg-copper/60 animate-bounce" style={{ animationDelay: "150ms" }} />
+                  <span className="w-1.5 h-1.5 rounded-full bg-copper/60 animate-bounce" style={{ animationDelay: "300ms" }} />
                 </div>
               </div>
             )}
@@ -176,7 +176,7 @@ export default function AIChat() {
                   key={s}
                   onClick={() => send(s)}
                   className="px-2.5 py-1 rounded-lg text-xs bg-white/[0.04] border border-white/[0.08]
-                    text-white/50 hover:text-cyan-400 hover:border-cyan-400/30 transition-all"
+                    text-white/50 hover:text-copper hover:border-copper/30 transition-all"
                 >
                   {s}
                 </button>
@@ -197,8 +197,8 @@ export default function AIChat() {
               <button
                 onClick={() => send(input)}
                 disabled={!input.trim() || loading}
-                className="w-9 h-9 rounded-xl bg-cyan-400 flex items-center justify-center text-[#020818]
-                  hover:bg-cyan-300 disabled:opacity-30 disabled:cursor-not-allowed
+                className="w-9 h-9 rounded-xl bg-copper flex items-center justify-center text-[#F4F1EA]
+                  hover:bg-copper-light disabled:opacity-30 disabled:cursor-not-allowed
                   active:scale-95 transition-all shrink-0"
               >
                 <Send size={14} />
@@ -250,10 +250,10 @@ export function AIChatFull() {
           <div key={i} className={`flex gap-3 ${msg.role === "user" ? "flex-row-reverse" : ""}`}>
             <div
               className={`w-9 h-9 rounded-xl shrink-0 flex items-center justify-center
-                ${msg.role === "assistant" ? "bg-cyan-400/20 border border-cyan-400/30" : "bg-white/10 border border-white/10"}`}
+                ${msg.role === "assistant" ? "bg-copper/20 border border-copper/30" : "bg-white/10 border border-white/10"}`}
             >
               {msg.role === "assistant" ? (
-                <Bot size={16} className="text-cyan-400" />
+                <Bot size={16} className="text-copper" />
               ) : (
                 <User size={16} className="text-white/60" />
               )}
@@ -262,7 +262,7 @@ export function AIChatFull() {
               className={`rounded-2xl px-5 py-3.5 text-sm max-w-[82%] leading-relaxed
                 ${msg.role === "assistant"
                   ? "bg-white/[0.04] border border-white/[0.08] text-white/80"
-                  : "bg-cyan-400/15 border border-cyan-400/20 text-white"
+                  : "bg-copper/15 border border-copper/20 text-white"
                 }`}
             >
               {msg.content}
@@ -274,13 +274,13 @@ export function AIChatFull() {
         ))}
         {loading && (
           <div className="flex gap-3">
-            <div className="w-9 h-9 rounded-xl bg-cyan-400/20 border border-cyan-400/30 flex items-center justify-center">
-              <Bot size={16} className="text-cyan-400" />
+            <div className="w-9 h-9 rounded-xl bg-copper/20 border border-copper/30 flex items-center justify-center">
+              <Bot size={16} className="text-copper" />
             </div>
             <div className="bg-white/[0.04] border border-white/[0.08] rounded-2xl px-5 py-4 flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-cyan-400/60 animate-bounce" style={{ animationDelay: "0ms" }} />
-              <span className="w-2 h-2 rounded-full bg-cyan-400/60 animate-bounce" style={{ animationDelay: "150ms" }} />
-              <span className="w-2 h-2 rounded-full bg-cyan-400/60 animate-bounce" style={{ animationDelay: "300ms" }} />
+              <span className="w-2 h-2 rounded-full bg-copper/60 animate-bounce" style={{ animationDelay: "0ms" }} />
+              <span className="w-2 h-2 rounded-full bg-copper/60 animate-bounce" style={{ animationDelay: "150ms" }} />
+              <span className="w-2 h-2 rounded-full bg-copper/60 animate-bounce" style={{ animationDelay: "300ms" }} />
             </div>
           </div>
         )}
@@ -295,7 +295,7 @@ export function AIChatFull() {
             <button
               key={s}
               onClick={() => send(s)}
-              className="px-3 py-1.5 rounded-xl text-xs glass-card text-white/50 hover:text-cyan-400 hover:border-cyan-400/30 transition-all"
+              className="px-3 py-1.5 rounded-xl text-xs glass-card text-white/50 hover:text-copper hover:border-copper/30 transition-all"
             >
               • {s}
             </button>
@@ -317,8 +317,8 @@ export function AIChatFull() {
         <button
           onClick={() => send(input)}
           disabled={!input.trim() || loading}
-          className="px-5 py-3 rounded-xl bg-cyan-400 text-[#020818] font-semibold text-sm
-            hover:bg-cyan-300 disabled:opacity-30 disabled:cursor-not-allowed
+          className="px-5 py-3 rounded-xl bg-copper text-[#F4F1EA] font-semibold text-sm
+            hover:bg-copper-light disabled:opacity-30 disabled:cursor-not-allowed
             active:scale-95 transition-all flex items-center gap-2 shrink-0"
         >
           <Send size={15} />

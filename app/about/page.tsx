@@ -50,7 +50,7 @@ export default function AboutPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/02-about-site.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="section-label">
             <span className="glow-dot" />
@@ -114,7 +114,7 @@ export default function AboutPage() {
                     fill
                     className="object-cover"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#020818]/60 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#111315]/60 via-transparent to-transparent" />
                 </div>
               </div>
               {/* Floating tag */}
@@ -155,8 +155,8 @@ export default function AboutPage() {
             {/* Education */}
             <div>
               <div className="flex items-center gap-3 mb-8">
-                <div className="w-10 h-10 rounded-xl bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center">
-                  <GraduationCap size={18} className="text-cyan-400" />
+                <div className="w-10 h-10 rounded-xl bg-copper/10 border border-copper/30 flex items-center justify-center">
+                  <GraduationCap size={18} className="text-copper" />
                 </div>
                 <h2 className="text-xl font-bold text-white">Education</h2>
               </div>
@@ -168,7 +168,7 @@ export default function AboutPage() {
                       <span className="tag text-[10px] shrink-0">{e.grade}</span>
                     </div>
                     <p className="text-white/50 text-xs">{e.school}</p>
-                    <p className="text-cyan-400/70 text-xs font-mono">{e.year}</p>
+                    <p className="text-copper/70 text-xs font-mono">{e.year}</p>
                   </div>
                 ))}
               </div>
@@ -177,8 +177,8 @@ export default function AboutPage() {
             {/* Experience */}
             <div>
               <div className="flex items-center gap-3 mb-8">
-                <div className="w-10 h-10 rounded-xl bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center">
-                  <Briefcase size={18} className="text-cyan-400" />
+                <div className="w-10 h-10 rounded-xl bg-copper/10 border border-copper/30 flex items-center justify-center">
+                  <Briefcase size={18} className="text-copper" />
                 </div>
                 <h2 className="text-xl font-bold text-white">Experience</h2>
               </div>
@@ -188,7 +188,7 @@ export default function AboutPage() {
                     <div className="flex items-start justify-between gap-2">
                       <div>
                         <h3 className="text-white font-semibold text-sm">{ex.role}</h3>
-                        <p className="text-cyan-400/80 text-xs">{ex.company}</p>
+                        <p className="text-copper/80 text-xs">{ex.company}</p>
                       </div>
                       <span className="text-white/30 text-xs font-mono shrink-0">{ex.period}</span>
                     </div>
@@ -196,7 +196,7 @@ export default function AboutPage() {
                     <ul className="space-y-1.5">
                       {ex.points.map((pt, j) => (
                         <li key={j} className="flex items-start gap-2 text-white/50 text-xs">
-                          <Star size={10} className="text-cyan-400/60 mt-0.5 shrink-0" />
+                          <Star size={10} className="text-copper/60 mt-0.5 shrink-0" />
                           {pt}
                         </li>
                       ))}

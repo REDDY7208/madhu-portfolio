@@ -4,14 +4,14 @@ import { skills } from "@/data/content";
 const categories = ["All", "BIM", "Structural", "Drafting", "Civil", "Planning", "Documentation", "3D", "Visualization"];
 
 const categoryColors: Record<string, string> = {
-  BIM: "from-cyan-500/20 to-teal-500/20 border-cyan-400/20",
-  Structural: "from-blue-500/20 to-indigo-500/20 border-blue-400/20",
-  Drafting: "from-violet-500/20 to-purple-500/20 border-violet-400/20",
-  Civil: "from-green-500/20 to-emerald-500/20 border-green-400/20",
-  Planning: "from-orange-500/20 to-amber-500/20 border-orange-400/20",
-  Documentation: "from-yellow-500/20 to-lime-500/20 border-yellow-400/20",
-  "3D": "from-pink-500/20 to-rose-500/20 border-pink-400/20",
-  Visualization: "from-fuchsia-500/20 to-pink-500/20 border-fuchsia-400/20",
+  BIM: "from-copper/20 to-copper/5 border-copper/20",
+  Structural: "from-copper/20 to-copper/5 border-copper/20",
+  Drafting: "from-copper/20 to-copper/5 border-copper/20",
+  Civil: "from-copper/20 to-copper/5 border-copper/20",
+  Planning: "from-copper/20 to-copper/5 border-copper/20",
+  Documentation: "from-copper/20 to-copper/5 border-copper/20",
+  "3D": "from-copper/20 to-copper/5 border-copper/20",
+  Visualization: "from-copper/20 to-copper/5 border-copper/20",
 };
 
 export default function SkillsPage() {
@@ -23,7 +23,7 @@ export default function SkillsPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/09-ai-civil-assistant.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="section-label">
             <span className="glow-dot" />
@@ -57,7 +57,7 @@ export default function SkillsPage() {
                   <div className="flex items-center gap-3">
                     <span className="text-3xl">{skill.icon}</span>
                     <div>
-                      <h3 className="text-white font-bold text-base group-hover:text-cyan-400 transition-colors">
+                      <h3 className="text-white font-bold text-base group-hover:text-copper transition-colors">
                         {skill.name}
                       </h3>
                       <span className="tag text-[10px]">{skill.category}</span>
@@ -68,11 +68,11 @@ export default function SkillsPage() {
                   <div className="space-y-1.5">
                     <div className="flex justify-between items-center">
                       <span className="text-white/30 text-xs font-mono">Proficiency</span>
-                      <span className="text-cyan-400 text-xs font-mono font-bold">{skill.level}%</span>
+                      <span className="text-copper text-xs font-mono font-bold">{skill.level}%</span>
                     </div>
                     <div className="h-1.5 rounded-full bg-white/[0.06] overflow-hidden">
                       <div
-                        className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-cyan-300 transition-all duration-700"
+                        className="h-full rounded-full bg-gradient-to-r from-copper to-copper-light transition-all duration-700"
                         style={{ width: `${skill.level}%` }}
                       />
                     </div>

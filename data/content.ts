@@ -101,7 +101,7 @@ export const services = [
       "Structural drawings & details",
     ],
     software: ["ETABS", "STAAD.Pro", "SAFE", "AutoCAD"],
-    color: "from-blue-500/20 to-cyan-500/20",
+    color: "from-copper/20 to-copper/5",
   },
   {
     id: "bim-3d",
@@ -116,7 +116,7 @@ export const services = [
       "BIM 360 collaboration",
     ],
     software: ["Revit", "Navisworks", "BIM 360", "AutoCAD"],
-    color: "from-cyan-500/20 to-teal-500/20",
+    color: "from-copper/20 to-copper/5",
   },
   {
     id: "architectural-planning",
@@ -131,7 +131,7 @@ export const services = [
       "Permit & approval drawings",
     ],
     software: ["AutoCAD", "Revit", "SketchUp"],
-    color: "from-violet-500/20 to-purple-500/20",
+    color: "from-copper/20 to-copper/5",
   },
   {
     id: "quantity-estimation",
@@ -146,7 +146,7 @@ export const services = [
       "Variation & final account",
     ],
     software: ["Excel", "AutoCAD", "Revit"],
-    color: "from-orange-500/20 to-amber-500/20",
+    color: "from-copper/20 to-copper/5",
   },
   {
     id: "construction-planning",
@@ -161,7 +161,7 @@ export const services = [
       "Progress monitoring",
     ],
     software: ["Primavera P6", "MS Project", "Excel"],
-    color: "from-green-500/20 to-emerald-500/20",
+    color: "from-copper/20 to-copper/5",
   },
   {
     id: "3d-visualization",
@@ -176,7 +176,7 @@ export const services = [
       "Client presentation models",
     ],
     software: ["Lumion", "SketchUp", "Revit", "AutoCAD"],
-    color: "from-pink-500/20 to-rose-500/20",
+    color: "from-copper/20 to-copper/5",
   },
 ];
 

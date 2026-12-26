@@ -28,7 +28,7 @@ export default function HousePlanningPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/08-house-planning.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="section-label">
             <span className="glow-dot" />
@@ -45,7 +45,7 @@ export default function HousePlanningPage() {
       </section>
 
       {/* ── Type selector ─────────────────────────────────────────────────── */}
-      <section className="py-10 border-b border-white/[0.06] sticky top-16 z-30 bg-[#020818]/90 backdrop-blur-xl">
+      <section className="py-10 border-b border-white/[0.06] sticky top-16 z-30 bg-[#111315]/90 backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap gap-3">
             {housePlans.map((h) => (
@@ -54,8 +54,8 @@ export default function HousePlanningPage() {
                 onClick={() => setActive(h.id)}
                 className={`px-5 py-2.5 rounded-xl text-sm font-semibold font-mono tracking-wider transition-all
                   ${active === h.id
-                    ? "bg-cyan-400 text-[#020818]"
-                    : "glass-card text-white/50 hover:text-white hover:border-cyan-400/30"
+                    ? "bg-copper text-[#F4F1EA]"
+                    : "glass-card text-white/50 hover:text-white hover:border-copper/30"
                   }`}
               >
                 {h.type}
@@ -78,7 +78,7 @@ export default function HousePlanningPage() {
                   fill
                   className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#020818]/60 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#111315]/60 to-transparent" />
                 <div className="absolute bottom-4 left-4">
                   <span className="tag">{plan.type}</span>
                   <h2 className="text-white font-bold text-xl mt-1">{plan.title}</h2>
@@ -90,7 +90,7 @@ export default function HousePlanningPage() {
                 {planViews.slice(0, 3).map((v) => (
                   <div key={v.label} className="relative h-24 rounded-xl overflow-hidden glass-card group">
                     <Image src={v.img} alt={v.label} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
-                    <div className="absolute inset-0 bg-[#020818]/50" />
+                    <div className="absolute inset-0 bg-[#111315]/50" />
                     <span className="absolute bottom-1.5 left-2 text-white/60 text-[9px] font-mono">{v.label}</span>
                   </div>
                 ))}
@@ -101,23 +101,23 @@ export default function HousePlanningPage() {
             <div className="space-y-6">
               <div>
                 <h2 className="text-white font-bold text-2xl mb-1">{plan.title}</h2>
-                <p className="text-cyan-400 font-mono text-sm">{plan.area}</p>
+                <p className="text-copper font-mono text-sm">{plan.area}</p>
               </div>
 
               {/* Stats row */}
               <div className="grid grid-cols-3 gap-3">
                 <div className="glass-card p-4 text-center space-y-1">
-                  <Bed size={18} className="text-cyan-400 mx-auto" />
+                  <Bed size={18} className="text-copper mx-auto" />
                   <p className="text-white font-bold text-xl">{plan.beds}</p>
                   <p className="text-white/40 text-xs">Bedrooms</p>
                 </div>
                 <div className="glass-card p-4 text-center space-y-1">
-                  <Bath size={18} className="text-cyan-400 mx-auto" />
+                  <Bath size={18} className="text-copper mx-auto" />
                   <p className="text-white font-bold text-xl">{plan.baths}</p>
                   <p className="text-white/40 text-xs">Bathrooms</p>
                 </div>
                 <div className="glass-card p-4 text-center space-y-1">
-                  <Home size={18} className="text-cyan-400 mx-auto" />
+                  <Home size={18} className="text-copper mx-auto" />
                   <p className="text-white font-bold text-xl">{plan.rooms.length}</p>
                   <p className="text-white/40 text-xs">Spaces</p>
                 </div>
@@ -129,7 +129,7 @@ export default function HousePlanningPage() {
                 <div className="grid grid-cols-2 gap-y-2 gap-x-4">
                   {plan.rooms.map((room) => (
                     <div key={room} className="flex items-center gap-2 text-white/60 text-sm">
-                      <CheckCircle size={12} className="text-cyan-400 shrink-0" />
+                      <CheckCircle size={12} className="text-copper shrink-0" />
                       {room}
                     </div>
                   ))}

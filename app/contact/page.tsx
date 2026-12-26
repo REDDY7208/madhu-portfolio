@@ -6,12 +6,12 @@ import { Mail, Phone, MapPin, Linkedin, Github, FileText, Send, CheckCircle } fr
 import PageShell from "@/components/PageShell";
 
 const contactInfo = [
-  { icon: <Mail size={18} className="text-cyan-400" />, label: "Email", value: "madhu@example.com", href: "mailto:madhu@example.com" },
-  { icon: <Phone size={18} className="text-cyan-400" />, label: "Phone", value: "+91 99999 99999", href: "tel:+919999999999" },
-  { icon: <MapPin size={18} className="text-cyan-400" />, label: "Location", value: "Hyderabad, India", href: null },
-  { icon: <Linkedin size={18} className="text-cyan-400" />, label: "LinkedIn", value: "linkedin.com/in/madhu-ce", href: "https://linkedin.com" },
-  { icon: <Github size={18} className="text-cyan-400" />, label: "GitHub", value: "github.com/madhu-ce", href: "https://github.com" },
-  { icon: <FileText size={18} className="text-cyan-400" />, label: "Resume", value: "Download PDF", href: "/resume.pdf" },
+  { icon: <Mail size={18} className="text-copper" />, label: "Email", value: "madhu@example.com", href: "mailto:madhu@example.com" },
+  { icon: <Phone size={18} className="text-copper" />, label: "Phone", value: "+91 99999 99999", href: "tel:+919999999999" },
+  { icon: <MapPin size={18} className="text-copper" />, label: "Location", value: "Hyderabad, India", href: null },
+  { icon: <Linkedin size={18} className="text-copper" />, label: "LinkedIn", value: "linkedin.com/in/madhu-ce", href: "https://linkedin.com" },
+  { icon: <Github size={18} className="text-copper" />, label: "GitHub", value: "github.com/madhu-ce", href: "https://github.com" },
+  { icon: <FileText size={18} className="text-copper" />, label: "Resume", value: "Download PDF", href: "/resume.pdf" },
 ];
 
 const projectTypes = [
@@ -50,7 +50,7 @@ export default function ContactPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/10-contact-footer.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="section-label">
             <span className="glow-dot" />
@@ -77,7 +77,7 @@ export default function ContactPage() {
                 <div className="space-y-3">
                   {contactInfo.map((c) => (
                     <div key={c.label} className="glass-card-hover p-4 rounded-xl flex items-center gap-4">
-                      <div className="w-10 h-10 rounded-xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center shrink-0">
+                      <div className="w-10 h-10 rounded-xl bg-copper/10 border border-copper/20 flex items-center justify-center shrink-0">
                         {c.icon}
                       </div>
                       <div className="min-w-0">
@@ -87,7 +87,7 @@ export default function ContactPage() {
                             href={c.href}
                             target={c.href.startsWith("http") ? "_blank" : undefined}
                             rel="noreferrer"
-                            className="text-white text-sm hover:text-cyan-400 transition-colors truncate block"
+                            className="text-white text-sm hover:text-copper transition-colors truncate block"
                           >
                             {c.value}
                           </a>
@@ -101,7 +101,7 @@ export default function ContactPage() {
               </div>
 
               {/* Response time */}
-              <div className="glass-card p-5 rounded-2xl border border-cyan-400/10">
+              <div className="glass-card p-5 rounded-2xl border border-copper/10">
                 <div className="flex items-center gap-2 mb-2">
                   <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                   <h3 className="text-white text-sm font-semibold">Response Time</h3>
@@ -178,7 +178,7 @@ export default function ContactPage() {
                     <select
                       value={form.projectType}
                       onChange={(e) => setForm({ ...form, projectType: e.target.value })}
-                      className="form-input bg-[#020818]"
+                      className="form-input bg-[#111315]"
                     >
                       <option value="">Select project type</option>
                       {projectTypes.map((t) => (

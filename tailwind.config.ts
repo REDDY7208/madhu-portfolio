@@ -35,17 +35,6 @@ const config: Config = {
           dark:  "#445C6D",
         },
         ink: "#202326",
-        // ── Legacy (kept for other pages) ──────────────────────────────
-        navy: {
-          950: "#020818",
-          900: "#050d1f",
-          800: "#0a1628",
-        },
-        cyan: {
-          400: "#22d3ee",
-          500: "#06b6d4",
-          600: "#0891b2",
-        },
       },
       fontFamily: {
         sans:    ["Inter", "system-ui", "sans-serif"],
@@ -56,7 +45,7 @@ const config: Config = {
         "eng-grid":
           "linear-gradient(rgba(184,107,69,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(184,107,69,0.04) 1px, transparent 1px)",
         "grid-pattern":
-          "linear-gradient(rgba(34,211,238,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(34,211,238,0.03) 1px, transparent 1px)",
+          "linear-gradient(rgba(184,107,69,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(184,107,69,0.04) 1px, transparent 1px)",
       },
       backgroundSize: {
         grid:     "40px 40px",
@@ -67,7 +56,6 @@ const config: Config = {
         "card-dark": "0 4px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.04)",
         copper:  "0 0 24px rgba(184,107,69,0.20)",
         glass:   "0 4px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.06)",
-        cyan:    "0 0 24px rgba(34,211,238,0.25)",
       },
       animation: {
         "fade-up":      "fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) forwards",
