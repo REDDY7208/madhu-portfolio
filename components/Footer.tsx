@@ -257,7 +257,7 @@ export default function Footer() {
           alignItems: "center", justifyContent: "space-between",
         }} className="sm:flex-row">
           <p style={{ fontSize: "11px", fontFamily: "JetBrains Mono, monospace", color: "rgba(244,241,234,0.2)", letterSpacing: "0.05em" }}>
-            © {new Date().getFullYear()} Madhu Sudan Reddy. All rights reserved.
+            © {new Date().getFullYear()} Madhu Sudhan Reddy. All rights reserved.
           </p>
           <p style={{ fontSize: "11px", fontFamily: "JetBrains Mono, monospace", color: "rgba(244,241,234,0.18)", letterSpacing: "0.08em" }}>
             CIVIL ENGINEER · BIM SPECIALIST · HYDERABAD, INDIA

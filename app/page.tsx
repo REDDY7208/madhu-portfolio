@@ -763,7 +763,7 @@ export default function HomePage() {
 
               <Reveal delay={80}>
                 <p className="text-base leading-relaxed" style={{ color: "rgba(32,35,38,0.7)" }}>
-                  Madhu Sudan Reddy is a Civil Engineering professional working across building planning,
+                  Madhu Sudhan Reddy is a Civil Engineering professional working across building planning,
                   structural design, BIM, 3D visualization and digital engineering workflows.
                 </p>
                 <p className="mt-3 text-base leading-relaxed" style={{ color: "rgba(32,35,38,0.6)" }}>
@@ -802,11 +802,11 @@ export default function HomePage() {
             {/* Image */}
             <Reveal delay={100}>
               <div className="relative rounded-2xl overflow-hidden" style={{ height: "520px", border: "1px solid #D8D4CC" }}>
-                <Image src="/images/02-about-site.jpg.png" alt="Madhu Sudan Reddy" fill className="object-cover img-hover" />
+                <Image src="/images/02-about-site.jpg.png" alt="Madhu Sudhan Reddy" fill className="object-cover img-hover" />
                 <div className="absolute inset-0" style={{ background: "linear-gradient(to top, rgba(32,35,38,0.4), transparent 60%)" }} />
                 <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl"
                   style={{ background: "rgba(244,241,234,0.92)", backdropFilter: "blur(12px)" }}>
-                  <p className="font-bold text-sm" style={{ color: "#202326" }}>Madhu Sudan Reddy</p>
+                  <p className="font-bold text-sm" style={{ color: "#202326" }}>Madhu Sudhan Reddy</p>
                   <p className="text-xs font-mono tracking-widest mt-0.5" style={{ color: "#B86B45" }}>Civil Engineer · BIM Specialist</p>
                 </div>
               </div>

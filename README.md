@@ -1,6 +1,6 @@
-# Madhu — Civil Engineering Portfolio
+# Madhu Sudhan Reddy — Civil Engineering Portfolio
 
-A professional portfolio website for a Civil Engineer specialising in BIM, structural design,
+A professional portfolio website for a Civil Engineer specializing in BIM, structural design,
 architectural planning, and AI-assisted engineering.
 
 Built with **Next.js 14 (App Router)** · **TypeScript** · **Tailwind CSS**
@@ -47,14 +47,14 @@ Open [http://localhost:3000](http://localhost:3000)
 
 | Token | Value |
 |---|---|
-| Background | `#020818` (dark navy) |
-| Primary accent | `#22d3ee` (cyan-400) |
-| Glass card | `bg-white/[0.04]` + `border-white/[0.08]` |
+| Background | `#111315` (charcoal), `#F4F1EA` (off-white sections) |
+| Primary accent | `#B86B45` (copper) |
+| Card | `bg-white/[0.04]` + `border-white/[0.08]` |
 | Font | Inter (sans) + JetBrains Mono |
 
 ---
 
-## Customisation
+## Customization
 
 ### Personal Details
 Update `data/content.ts` — projects, services, skills, house plans.
@@ -79,4 +79,4 @@ with a call to your API route (`/api/chat`) that proxies to OpenAI.
 - **Tailwind CSS** — utility-first styling
 - **Framer Motion** — (ready to use, import in components)
 - **Lucide React** — icons
-- **next/image** — optimised images
+- **next/image** — optimized images

@@ -109,7 +109,7 @@
     @apply glass-card transition-all duration-300;
   }
   .glass-card-hover:hover {
-    border-color: rgba(34,211,238,0.3);
+    border-color: rgba(184,107,69,0.3);
     background: rgba(255,255,255,0.07);
   }
 
@@ -261,8 +261,8 @@
 
   .bg-grid {
     background-image:
-      linear-gradient(rgba(34,211,238,0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(34,211,238,0.03) 1px, transparent 1px);
+      linear-gradient(rgba(184,107,69,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,107,69,0.03) 1px, transparent 1px);
     background-size: 40px 40px;
   }
 
@@ -426,7 +426,7 @@
 
   /* ── Hero glow (legacy) ── */
   .hero-glow {
-    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(34,211,238,0.08) 0%, transparent 70%);
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(184,107,69,0.08) 0%, transparent 70%);
   }
 
   /* ── Image hover scale ── */

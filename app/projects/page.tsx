@@ -30,7 +30,7 @@ export default function ProjectsPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/04-projects.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="section-label">
             <span className="glow-dot" />
@@ -46,7 +46,7 @@ export default function ProjectsPage() {
       </section>
 
       {/* ── Filters ───────────────────────────────────────────────────────── */}
-      <section className="py-8 border-b border-white/[0.06] sticky top-16 z-30 bg-[#020818]/90 backdrop-blur-xl">
+      <section className="py-8 border-b border-white/[0.06] sticky top-16 z-30 bg-[#111315]/90 backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap gap-2">
             {filters.map((f) => (
@@ -55,8 +55,8 @@ export default function ProjectsPage() {
                 onClick={() => setActive(f.id)}
                 className={`px-4 py-2 rounded-xl text-xs font-mono font-semibold tracking-widest transition-all duration-200
                   ${active === f.id
-                    ? "bg-cyan-400 text-[#020818]"
-                    : "glass-card text-white/50 hover:text-white hover:border-cyan-400/30"
+                    ? "bg-copper text-[#F4F1EA]"
+                    : "glass-card text-white/50 hover:text-white hover:border-copper/30"
                   }`}
               >
                 {f.label}
@@ -84,7 +84,7 @@ export default function ProjectsPage() {
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#020818]/80 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#111315]/80 via-transparent to-transparent" />
                   <div className="absolute top-3 left-3">
                     <span className="tag text-[10px]">{p.type}</span>
                   </div>
@@ -92,7 +92,7 @@ export default function ProjectsPage() {
 
                 {/* Content */}
                 <div className="p-5 space-y-3">
-                  <h3 className="text-white font-bold group-hover:text-cyan-400 transition-colors">
+                  <h3 className="text-white font-bold group-hover:text-copper transition-colors">
                     {p.name}
                   </h3>
 
@@ -114,7 +114,7 @@ export default function ProjectsPage() {
 
                   <div className="flex items-center justify-between pt-2 border-t border-white/[0.06]">
                     <span className="text-white/30 text-xs font-mono">{p.tags.slice(0, 2).join(" · ")}</span>
-                    <span className="text-cyan-400 text-xs flex items-center gap-1 group-hover:gap-2 transition-all">
+                    <span className="text-copper text-xs flex items-center gap-1 group-hover:gap-2 transition-all">
                       View Case Study <ArrowRight size={11} />
                     </span>
                   </div>

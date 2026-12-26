@@ -53,7 +53,7 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#020818] via-[#020818]/50 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#111315] via-[#111315]/50 to-transparent" />
 
         {/* Back link */}
         <div className="absolute top-8 left-4 sm:left-8">
@@ -118,7 +118,7 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
                 <h3 className="text-white font-semibold mb-3">Services Provided</h3>
                 <div className="flex flex-wrap gap-2">
                   {project.services.map((s) => (
-                    <span key={s} className="px-4 py-2 rounded-xl glass-card text-white/60 text-sm border border-cyan-400/20 hover:border-cyan-400/40 transition-colors">
+                    <span key={s} className="px-4 py-2 rounded-xl glass-card text-white/60 text-sm border border-copper/20 hover:border-copper/40 transition-colors">
                       {s}
                     </span>
                   ))}
@@ -156,7 +156,7 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
                 onClick={() => setActiveTab(tab)}
                 className={`px-4 py-2 rounded-xl text-sm font-medium transition-all
                   ${activeTab === tab
-                    ? "bg-cyan-400 text-[#020818]"
+                    ? "bg-copper text-[#F4F1EA]"
                     : "text-white/50 hover:text-white glass-card"
                   }`}
               >
@@ -175,7 +175,7 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#020818]/40 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#111315]/40 to-transparent" />
                 <div className="absolute bottom-3 left-3">
                   <span className="tag text-[10px]">{activeTab} {i + 1}</span>
                 </div>
@@ -200,10 +200,10 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
                 <Link key={p.id} href={`/projects/${p.id}`} className="glass-card-hover group overflow-hidden rounded-2xl">
                   <div className="relative h-44 overflow-hidden">
                     <Image src={p.image} alt={p.name} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#020818]/70 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#111315]/70 to-transparent" />
                   </div>
                   <div className="p-4">
-                    <h3 className="text-white font-semibold text-sm group-hover:text-cyan-400 transition-colors">{p.name}</h3>
+                    <h3 className="text-white font-semibold text-sm group-hover:text-copper transition-colors">{p.name}</h3>
                     <div className="flex items-center gap-3 mt-1 text-white/30 text-xs">
                       <span className="flex items-center gap-1"><MapPin size={10} />{p.location}</span>
                       <span className="flex items-center gap-1"><Calendar size={10} />{p.year}</span>

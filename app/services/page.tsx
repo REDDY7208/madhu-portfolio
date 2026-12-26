@@ -12,7 +12,7 @@ export default function ServicesPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/03-services.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="section-label">
             <span className="glow-dot" />
@@ -42,7 +42,7 @@ export default function ServicesPage() {
                   {["🏗️", "📐", "🏠", "📊", "🗓️", "✨"][i]}
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-xl mb-2 group-hover:text-cyan-400 transition-colors">
+                  <h3 className="text-white font-bold text-xl mb-2 group-hover:text-copper transition-colors">
                     {svc.title}
                   </h3>
                   <p className="text-white/50 text-sm leading-relaxed">{svc.description}</p>
@@ -52,7 +52,7 @@ export default function ServicesPage() {
                 <ul className="space-y-2">
                   {svc.details.map((d) => (
                     <li key={d} className="flex items-start gap-2.5 text-white/60 text-sm">
-                      <CheckCircle size={14} className="text-cyan-400 mt-0.5 shrink-0" />
+                      <CheckCircle size={14} className="text-copper mt-0.5 shrink-0" />
                       {d}
                     </li>
                   ))}
@@ -96,7 +96,7 @@ export default function ServicesPage() {
                 <span className="text-5xl font-bold text-white/[0.04] font-mono absolute top-3 right-4">
                   {step.n}
                 </span>
-                <p className="text-cyan-400 text-xs font-mono font-bold tracking-widest">{step.n}</p>
+                <p className="text-copper text-xs font-mono font-bold tracking-widest">{step.n}</p>
                 <h3 className="text-white font-semibold text-sm">{step.title}</h3>
                 <p className="text-white/40 text-xs">{step.desc}</p>
               </div>

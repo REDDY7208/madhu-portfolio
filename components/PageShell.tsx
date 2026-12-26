@@ -32,7 +32,7 @@ export function PageBanner({ label, title, highlight, subtitle, image }: PageBan
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{ backgroundImage: `url(${image})` }}
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#020818]/95 via-[#020818]/80 to-[#020818]/60" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#111315]/95 via-[#111315]/80 to-[#111315]/60" />
         </>
       ) : (
         <div className="absolute inset-0 bg-grid hero-glow" />

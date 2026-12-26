@@ -67,11 +67,11 @@ export default function StructuralPage() {
           className="absolute inset-0 parallax-bg"
           style={{ backgroundImage: "url('/images/07-structural-design.jpg.png')" }}
         />
-        <div className="absolute inset-0 bg-[#020818]/50" />
+        <div className="absolute inset-0 bg-[#111315]/50" />
         <div className="relative w-full px-4 sm:px-8 lg:px-16 py-32">
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-12 h-12 rounded-2xl bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center">
-              <ShieldCheck size={22} className="text-cyan-400" />
+            <div className="w-12 h-12 rounded-2xl bg-copper/10 border border-copper/30 flex items-center justify-center">
+              <ShieldCheck size={22} className="text-copper" />
             </div>
             <div className="section-label">Structural Design</div>
           </div>
@@ -102,14 +102,14 @@ export default function StructuralPage() {
             {sections.map((s) => (
               <div key={s.title} className="glass-card-hover p-6 space-y-4 rounded-2xl group">
                 <span className="text-3xl">{s.icon}</span>
-                <h3 className="text-white font-bold text-lg group-hover:text-cyan-400 transition-colors">
+                <h3 className="text-white font-bold text-lg group-hover:text-copper transition-colors">
                   {s.title}
                 </h3>
                 <p className="text-white/50 text-sm leading-relaxed">{s.desc}</p>
                 <ul className="space-y-1.5">
                   {s.points.map((pt) => (
                     <li key={pt} className="flex items-center gap-2 text-white/60 text-sm">
-                      <CheckCircle size={12} className="text-cyan-400 shrink-0" />
+                      <CheckCircle size={12} className="text-copper shrink-0" />
                       {pt}
                     </li>
                   ))}
@@ -158,7 +158,7 @@ export default function StructuralPage() {
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#020818]/70 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#111315]/70 to-transparent" />
                 <div className="absolute bottom-3 left-3">
                   <span className="tag text-[10px]">{item.label}</span>
                 </div>
